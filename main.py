@@ -15,9 +15,9 @@ if OTA.update():
     print("Aggiornato e riavviato!")
 
 # --- IL TUO CODICE VERO E PROPRIO ---
-print("Benvenuto nella versione 1.0 del firmware!")
+print("Benvenuto nella versione 1.5 del firmware!")
 
 led = Pin(2, Pin.OUT)
 while True:
     led.value(not led.value()) # Lampeggio lento
-    time.sleep(2)
+    time.sleep(1)
