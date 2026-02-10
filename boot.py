@@ -6,7 +6,7 @@ import secrets  # <--- Importiamo il file con le password
 
 # Configura il LED (acceso durante la connessione)
 led = Pin(2, Pin.OUT)
-led.value(0) # Acceso
+led.value(1) # Acceso
 
 wlan = network.WLAN(network.STA_IF)
 wlan.active(True)
@@ -19,4 +19,4 @@ if not wlan.isconnected():
 
 webrepl.start()
 print('Connesso! IP:', wlan.ifconfig()[0])
-led.value(1) # Spento
+led.value(0) # Spento
