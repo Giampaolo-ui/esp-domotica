@@ -1,4 +1,5 @@
 import network
+import webrepl
 import time
 from machine import Pin
 import secrets  # <--- Importiamo il file con le password
@@ -16,5 +17,6 @@ if not wlan.isconnected():
     while not wlan.isconnected():
         time.sleep(0.5)
 
+webrepl.start()
 print('Connesso! IP:', wlan.ifconfig()[0])
 led.value(1) # Spento
