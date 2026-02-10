@@ -1,0 +1,6 @@
+{
+    "files.exclude": {
+        ".tempfs": true,
+        ".vscode": true
+    }
+}
