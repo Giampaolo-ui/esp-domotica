@@ -4,10 +4,9 @@ from machine import Pin
 
 # --- CONFIGURAZIONE OTA ---
 OTA = Senko(
-  user="TUO_NOME_UTENTE_GITHUB",  # Es. "mariorossi"
-  repo="esp-domotica",            # Il nome della tua repo
-  branch="main",                  # Solitamente "main" o "master"
-  files=["main.py"]               # I file che vuoi tenere aggiornati
+  user="Giampaolo-ui",
+  repo="esp-domotica",
+  files=["boot.py", "main.py"] # NON includere secrets.py qui!
 )
 
 # --- CONTROLLO AGGIORNAMENTI ---
